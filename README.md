@@ -24,13 +24,12 @@ Eğitim kurumlarında sirkülasyonun yüksek olması, veriye dayalı karar verme
 
 ## 📂 Depo İçeriği
 - `index.html`: Portfolyo web sitesi kaynak kodu.
-- `CVNesCelik.pdf`: Güncel özgeçmiş.
 - `sql_scripts/`: Veritabanı şeması ve veri üretim kodları.
 
 ---
 
 ## 🌐 Bağlantılar
-- **Portfolio:** [Canlı Web Sitem](https://neslihan-celik-portfolio.netlify.app) (Netlify linkini buraya ekleyebilirsin)
+- **Portfolio:** [Canlı Web Sitem](https://nescelik.netlify.app/#) 
 - **Medium:** [medium.com/@nescelik](https://medium.com/@nescelik)
 - **LinkedIn:** [linkedin.com/in/nes-celik/](https://www.linkedin.com/in/nes-celik/)
 
